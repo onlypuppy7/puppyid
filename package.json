@@ -1,0 +1,31 @@
+{
+  "name": "puppyid",
+  "version": "1.0.1",
+  "description": "Lightweight utility for generating unique process and random IDs in Node.js",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "keywords": [
+    "id",
+    "uuid",
+    "unique",
+    "process",
+    "identifier",
+    "random",
+    "nodejs",
+    "utility",
+    "puppyid",
+    "onlypuppy7"
+  ],
+  "scripts": {
+    "test": "node src/tests/test.js"
+  },
+  "author": "onlypuppy7",
+  "license": "MIT",
+  "dependencies": {
+    "nanoid": "^5.1.6",
+    "puppyscrambled": "^1.0.2"
+  }
+}
