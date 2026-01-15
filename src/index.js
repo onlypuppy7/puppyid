@@ -1,6 +1,6 @@
 import scrambled from 'puppyscrambled';
 
-export const createId = () => scrambled.getRandomChar() + scrambled.getRandomChar() + scrambled.getRandomChar();
+export const createId = (len = 3) => scrambled.getScrambled(len, len);
 
 export const id = createId();
 

@@ -1,6 +1,6 @@
 {
   "name": "puppyid",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "Lightweight utility for generating unique process and random IDs in Node.js",
   "type": "module",
   "main": "./src/index.js",
